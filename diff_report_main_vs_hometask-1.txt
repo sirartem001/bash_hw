@@ -1,0 +1,24 @@
+Отчет о различиях между ветками
+================================
+Репозиторий: git@github.com:sirartem001/tank-software-design.git
+Ветка 1: main
+Ветка 2: hometask-1
+Дата генерации: 2025-10-06 17:24:37
+================================
+
+СПИСОК ИЗМЕНЕННЫХ ФАЙЛОВ:
+M	build.gradle
+M	gradle/wrapper/gradle-wrapper.jar
+M	gradle/wrapper/gradle-wrapper.properties
+M	gradlew
+M	gradlew.bat
+M	src/main/java/ru/mipt/bit/platformer/GameDesktopLauncher.java
+A	src/main/java/ru/mipt/bit/platformer/Player.java
+A	src/main/java/ru/mipt/bit/platformer/RigidBody.java
+A	src/main/java/ru/mipt/bit/platformer/Tree.java
+
+СТАТИСТИКА:
+Всего измененных файлов: 9
+Добавлено (A): 3
+Удалено (D): 0
+Изменено (M): 6
